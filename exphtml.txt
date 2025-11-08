@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Static Website</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header>
+  <h1>POPCORNMETER</h1>
+  <img src="banner.jpg" alt="Website Banner" style="width:300px; height:auto;">
+  <nav>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- College info -->
+<section class="college-info">
+  <h2>TEAM MEMBERS</h2>
+  <p>Pradnya Gaikwad</p>
+  <p>Dhanashree Gawad</p>
+  <p>Pranjal Chawan</p>
+</section>
+
+<main>
+  <section>
+    <h2>Welcome to PopcornMeter!</h2>
+    <p>PopcornMeter is your go-to website for honest movie reviews, ratings, and recommendations. 
+       Discover what’s hot in theaters, read opinions from fellow movie lovers, 
+       and never miss a blockbuster again!</p>
+
+    <button onclick="showMessage()">Click Me</button>
+    <p id="message"></p>
+
+    <!-- Email & Phone validation -->
+    <h3>Subscribe to our Popcornmeter</h3>
+    <input type="text" id="email" placeholder="Enter your email" /> <br><br>
+    <input type="text" id="phone" placeholder="Enter your phone number" /> <br><br>
+    <button onclick="validateForm()">Submit</button>
+  </section>
+</main>
+
+<footer>
+  <p>© 2025 FullStackJava</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

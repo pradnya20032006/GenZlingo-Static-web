@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GenZlingo - Learn Languages Through Memes</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .float { animation: floatAnim 3s ease-in-out infinite; }
+    @keyframes floatAnim { 0%,100%{transform:translateY(0);}50%{transform:translateY(-15px);} }
+  </style>
+</head>
+<body class="font-[Poppins] bg-gradient-to-b from-white to-[#FFF7FB] text-[#563C5C]">
+
+  <!-- HEADER -->
+  <header class="max-w-6xl mx-auto px-6 py-6 flex items-center justify-between">
+    <div class="flex items-center gap-4">
+      <img src="assets/logo.png" alt="GenZlingo logo" class="h-10 w-auto">
+      <div>
+        <div class="text-xl font-extrabold bg-gradient-to-r from-[#FFC1CC] to-[#563C5C] bg-clip-text text-transparent">GenZlingo</div>
+        <div class="text-xs -mt-1 text-gray-500">From LOLs to Lingos</div>
+      </div>
+    </div>
+    <nav class="hidden md:flex gap-6 items-center text-sm">
+      <a href="#features" class="hover:underline">Features</a>
+      <a href="#about" class="hover:underline">About</a>
+      <a href="#how" class="hover:underline">How it Works</a>
+      <a href="#examples" class="hover:underline">Examples</a>
+      <a href="#team" class="hover:underline">Team</a>
+      <button class="px-4 py-2 rounded-full border border-[#563C5C] text-sm font-medium">Download</button>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="max-w-6xl mx-auto px-6 py-12 grid md:grid-cols-2 gap-10 items-center">
+    <div>
+      <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">
+        Learn Languages <span class="block md:inline bg-gradient-to-r from-[#FFC1CC] to-[#563C5C] bg-clip-text text-transparent">Through Memes</span>
+      </h1>
+      <p class="mt-4 text-lg text-gray-600 max-w-xl">
+        Finally, a language app that gets your brain! Master new languages with trending memes, viral content, and activities that actually make learning fun.
+      </p>
+      <div class="mt-6 flex gap-4 items-center">
+        <button class="px-6 py-3 rounded-full font-semibold shadow-lg transform hover:-translate-y-0.5 transition bg-gradient-to-r from-[#FFC1CC] to-[#563C5C] text-white">Download Free</button>
+        <button class="px-5 py-3 rounded-full font-medium border-2 border-[#563C5C] bg-transparent">Watch Demo</button>
+      </div>
+    </div>
+    <div class="relative flex justify-center md:justify-end">
+      <div class="w-64 h-128 bg-gradient-to-br from-[#FFF0F4] to-[#F6F0FA] rounded-3xl shadow-2xl p-4 rotate-3 float">
+        <img src="assets/app-screenshot.png" alt="app screenshot" class="w-full h-full object-cover rounded-xl">
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" class="max-w-6xl mx-auto px-6 py-12">
+    <h2 class="text-3xl font-extrabold mb-6">Features</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="p-5 rounded-xl shadow bg-white cursor-pointer" onclick="toggleDropdown('meme')">
+        <div class="flex items-center gap-3">
+          <div class="text-3xl">📸</div>
+          <h3 class="font-semibold">Meme-Based Learning <span class="text-xs px-2 py-1 rounded-full bg-[#FFF0F4] text-[#D6336C]">Most Popular</span></h3>
+        </div>
+        <p id="meme" class="mt-2 text-sm text-gray-600 hidden">Learn through viral memes and trending content.</p>
+      </div>
+      <div class="p-5 rounded-xl shadow bg-white cursor-pointer" onclick="toggleDropdown('fun')">
+        <div class="flex items-center gap-3">
+          <div class="text-3xl">🎮</div>
+          <h3 class="font-semibold">Fun Activities <span class="text-xs px-2 py-1 rounded-full bg-[#FFF0F4] text-[#D6336C]">Addictive</span></h3>
+        </div>
+        <p id="fun" class="mt-2 text-sm text-gray-600 hidden">Interactive games, challenges, and quizzes that don’t feel like studying.</p>
+      </div>
+      <div class="p-5 rounded-xl shadow bg-white cursor-pointer" onclick="toggleDropdown('trending')">
+        <div class="flex items-center gap-3">
+          <div class="text-3xl">🔥</div>
+          <h3 class="font-semibold">Trending Content <span class="text-xs px-2 py-1 rounded-full bg-[#FFF0F4] text-[#D6336C]">Updated Daily</span></h3>
+        </div>
+        <p id="trending" class="mt-2 text-sm text-gray-600 hidden">Always updated with memes, slang, and cultural references.</p>
+      </div>
+      <div class="p-5 rounded-xl shadow bg-white cursor-pointer" onclick="toggleDropdown('social')">
+        <div class="flex items-center gap-3">
+          <div class="text-3xl">🤝</div>
+          <h3 class="font-semibold">Social Learning <span class="text-xs px-2 py-1 rounded-full bg-[#FFF0F4] text-[#D6336C]">Community</span></h3>
+        </div>
+        <p id="social" class="mt-2 text-sm text-gray-600 hidden">Share memes, compete with friends, and learn in a community.</p>
+      </div>
+      <div class="p-5 rounded-xl shadow bg-white cursor-pointer" onclick="toggleDropdown('quick')">
+        <div class="flex items-center gap-3">
+          <div class="text-3xl">⏱️</div>
+          <h3 class="font-semibold">Quick Sessions <span class="text-xs px-2 py-1 rounded-full bg-[#FFF0F4] text-[#D6336C]">Micro-Learning</span></h3>
+        </div>
+        <p id="quick" class="mt-2 text-sm text-gray-600 hidden">5-minute micro-learning sessions that fit between TikTok scrolling.</p>
+      </div>
+      <div class="p-5 rounded-xl shadow bg-white cursor-pointer" onclick="toggleDropdown('funny')">
+        <div class="flex items-center gap-3">
+          <div class="text-3xl">✨</div>
+          <h3 class="font-semibold">Actually Fun <span class="text-xs px-2 py-1 rounded-full bg-[#FFF0F4] text-[#D6336C]">Finally!</span></h3>
+        </div>
+        <p id="funny" class="mt-2 text-sm text-gray-600 hidden">The first language app you’ll want to open daily.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT US -->
+  <!-- ABOUT US -->
+<section id="about" class="max-w-6xl mx-auto px-6 py-12 bg-[#FFF7FB] rounded-xl mt-12">
+  <h2 class="text-3xl font-extrabold mb-6">Meet Our Learning Llama</h2>
+  <div class="grid md:grid-cols-2 gap-8 items-center">
+    <div>
+      <p class="text-gray-600 mb-4">
+        GenZlingo was born from frustration—learning languages felt boring and like homework. We wanted something fun, viral, and brain-friendly. That’s why we built GenZlingo, guided by our Learning Llama: learning should be chill, fun, and actually stick.
+      </p>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div class="p-4 bg-white rounded-lg shadow">
+          <h4 class="font-semibold">Our Mission</h4>
+          <p class="mt-2 text-sm text-gray-600">Make language learning actually fun and natural.</p>
+        </div>
+        <div class="p-4 bg-white rounded-lg shadow">
+          <h4 class="font-semibold">Our Vision</h4>
+          <p class="mt-2 text-sm text-gray-600">A world where everyone speaks with memes, culture, and humor.</p>
+        </div>
+      </div>
+    </div>
+    <div class="flex justify-center md:justify-end">
+  <video class="w-96 h-96 rounded-xl float" autoplay loop muted playsinline>
+    <source src="assets/llama-video.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+</div>
+  </div>
+</section>
+
+
+  <!-- HOW IT WORKS -->
+  <section id="how" class="max-w-6xl mx-auto px-6 py-12 mt-12">
+    <h2 class="text-3xl font-extrabold mb-6">How It Works</h2>
+    <div class="grid md:grid-cols-4 gap-6">
+      <div class="p-5 bg-white rounded-xl shadow cursor-pointer float">
+        <h3 class="font-semibold mb-2">Scroll Memes & Viral Content</h3>
+        <p class="text-sm text-gray-600">Get daily meme lessons to learn naturally.</p>
+      </div>
+      <div class="p-5 bg-white rounded-xl shadow cursor-pointer float">
+        <h3 class="font-semibold mb-2">Play Quick Games</h3>
+        <p class="text-sm text-gray-600">Test knowledge with interactive challenges.</p>
+      </div>
+      <div class="p-5 bg-white rounded-xl shadow cursor-pointer float">
+        <h3 class="font-semibold mb-2">Join Community</h3>
+        <p class="text-sm text-gray-600">Learn together, share progress.</p>
+      </div>
+      <div class="p-5 bg-white rounded-xl shadow cursor-pointer float">
+        <h3 class="font-semibold mb-2">See Results Fast</h3>
+        <p class="text-sm text-gray-600">Learn languages the Gen Z way.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXAMPLES -->
+  <section id="examples" class="max-w-6xl mx-auto px-6 py-12 mt-12">
+    <h2 class="text-3xl font-extrabold mb-6">Examples</h2>
+    <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
+      <div class="bg-white rounded-xl shadow p-4 float">
+        <img src="assets/meme1.png" alt="Meme example 1" class="rounded-lg">
+        <p class="mt-2 text-sm text-gray-600">English → Spanish, French, Japanese</p>
+      </div>
+      <div class="bg-white rounded-xl shadow p-4 float">
+        <img src="assets/meme2.png" alt="Meme example 2" class="rounded-lg">
+        <p class="mt-2 text-sm text-gray-600">English → Spanish, French, Japanese</p>
+      </div>
+      <div class="bg-white rounded-xl shadow p-4 float">
+        <img src="assets/meme3.png" alt="Meme example 3" class="rounded-lg">
+        <p class="mt-2 text-sm text-gray-600">English → Spanish, French, Japanese</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section id="team" class="max-w-6xl mx-auto px-6 py-12 mt-12">
+    <h2 class="text-3xl font-extrabold mb-6">Our Team</h2>
+    <div class="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
+      <div class="p-5 bg-white rounded-xl shadow text-center">
+        <h4 class="font-semibold">Arnav Doundkar</h4>
+        <p class="text-sm text-gray-600">Front-End Developer – Builds the app interface.</p>
+      </div>
+      <div class="p-5 bg-white rounded-xl shadow text-center">
+        <h4 class="font-semibold">Pradnya Gaikwad</h4>
+        <p class="text-sm text-gray-600">Back-End Developer – Handles server, APIs, and database.</p>
+      </div>
+      <div class="p-5 bg-white rounded-xl shadow text-center">
+        <h4 class="font-semibold">Pranjal Chawan</h4>
+        <p class="text-sm text-gray-600">UI/UX Designer – Designs engaging, meme-friendly app experience.</p>
+      </div>
+      <div class="p-5 bg-white rounded-xl shadow text-center">
+        <h4 class="font-semibold">Daksh Choudhary</h4>
+        <p class="text-sm text-gray-600">Communications & Marketing Lead – Manages branding, social media, content.</p>
+      </div>
+      <div class="p-5 bg-white rounded-xl shadow text-center">
+        <h4 class="font-semibold">Dhanashree Gawad</h4>
+        <p class="text-sm text-gray-600">Growth & Strategy Lead – Drives user growth, engagement, and strategic decisions.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CALL TO ACTION -->
+  <section class="max-w-6xl mx-auto px-6 py-12 mt-12 rounded-xl bg-gradient-to-r from-[#FFC1CC] to-[#563C5C] text-white text-center">
+    <h2 class="text-3xl font-extrabold mb-4">Ready to Learn Languages the Meme Way?</h2>
+    <p class="mb-6">Join the community of meme learners today!</p>
+    <div class="flex justify-center gap-4">
+      <button class="px-6 py-3 rounded-full font-semibold bg-white text-[#563C5C] shadow-lg hover:scale-105 transition">Download Free</button>
+      <button class="px-6 py-3 rounded-full font-semibold border-2 border-white hover:bg-white hover:text-[#563C5C] transition">Join Community</button>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="max-w-6xl mx-auto px-6 py-8 mt-12 text-gray-500">
+    <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+      <div class="flex gap-4">
+        <a href="#features" class="hover:underline">Features</a>
+        <a href="#about" class="hover:underline">About Us</a>
+        <a href="#how" class="hover:underline">How It Works</a>
+        <a href="#examples" class="hover:underline">Examples</a>
+        <a href="#team" class="hover:underline">Team</a>
+        <a href="#" class="hover:underline">Download</a>
+      </div>
+      <div class="flex gap-4 text-2xl">
+        <a href="#">📱</a>
+        <a href="#">📸</a>
+        <a href="#">▶️</a>
+        <a href="#">🐦</a>
+      </div>
+    </div>
+    <div class="mt-4 text-sm text-center">© 2025 GenZlingo</div>
+  </footer>
+
+  <!-- SCRIPT -->
+  <script>
+    function toggleDropdown(id) {
+      const el = document.getElementById(id);
+      el.classList.toggle('hidden');
+    }
+  </script>
+
+</body>
+</html>
